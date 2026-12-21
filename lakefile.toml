@@ -1,0 +1,15 @@
+name = "multiplication_windows"
+version = "0.1.0"
+defaultTargets = ["Window"]
+
+[[lean_lib]]
+name = "Window"
+# Replay.lean reads traditional, unsplit .olean files. The proof modules
+# deliberately use this format alongside mathlib's module-system imports.
+allowNonModules = true
+leanOptions = { warningAsError = true }
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "9d581dfff2e41de989072ea63abf3daf69311520"
