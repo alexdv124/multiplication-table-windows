@@ -39,7 +39,7 @@ The value $33=3\cdot11$ illustrates a subtlety. It passes the divisor test, but 
 Install Git and [elan](https://github.com/leanprover/elan). On Linux, macOS or WSL, run
 
 ~~~sh
-git clone https://github.com/tkuzyuminskaya1988-hue/multiplication-table-windows.git
+git clone https://github.com/alexdv124/multiplication-table-windows.git
 cd multiplication-table-windows
 sh verify.sh
 ~~~
@@ -97,3 +97,7 @@ Indeed, the divisor range $(k^2/N,k]$ contains $(bk,k]$ and is contained in $(ak
 ## AI assistance and review
 
 The project owner directed the investigation. OpenAI Codex developed the argument and wrote the Lean formalization. AI agents assisted with checking the reasoning and searching for prior work. The proof can be checked locally using the commands above. External mathematical review is welcome.
+
+## Source history
+
+This edition preserves the history of the [original public project](https://github.com/tkuzyuminskaya1988-hue/multiplication-table-windows). The Lean sources are unchanged. The [verification workflow](.github/workflows/verify.yml) is available on demand in GitHub Actions.
